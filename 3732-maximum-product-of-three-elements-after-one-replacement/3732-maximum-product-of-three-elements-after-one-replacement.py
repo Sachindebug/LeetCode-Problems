@@ -1,6 +1,5 @@
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
-        
         nums.sort()
         l1 = nums[-1] * nums[-2]
         l2 = nums[-1] * nums[0]
